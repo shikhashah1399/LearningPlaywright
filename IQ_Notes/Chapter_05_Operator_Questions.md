@@ -25,3 +25,19 @@ Answers
 8. Prefix `++x` increments then returns the value; postfix `x++` returns the old value then increments.
 9. The comma operator evaluates multiple expressions and returns the last one: `(a = 1, b = 2, a + b)` → `3`. It's rare but appears in for-loops or compact expressions.
 10. Floating point precision: operations like `0.1 + 0.2 !== 0.3`. Mitigate with rounding, `Number.EPSILON` comparisons, or use integers/BigInt for exact arithmetic when appropriate.
+
+New examples: `11_String.js` to `15_Null_coelescing.js`
+
+11. What does the `+` operator do when one operand is a string?
+12. What is the ternary operator and what are its three parts?
+13. Why should deeply nested ternary expressions be used carefully?
+14. What is the difference between prefix and postfix increment/decrement operators?
+15. What does the nullish coalescing operator (`??`) do, and how is it different from `||`?
+
+Answers for new examples
+
+11. If either operand is a string, `+` usually performs string concatenation, so `"Hi" + "Dev"` produces `"HiDev"`. Other arithmetic operators generally coerce strings to numbers.
+12. The ternary operator is a compact conditional expression: `condition ? valueIfTrue : valueIfFalse`.
+13. Nested ternaries can be difficult to read and maintain. Use parentheses, clear formatting, or `if/else` when there are several conditions.
+14. Prefix (`++value`) changes the value before the expression uses it; postfix (`value++`) uses the old value and changes it afterward.
+15. `??` uses the right side only when the left side is `null` or `undefined`. `||` also replaces other falsy values such as `0`, `false`, and `""`.
